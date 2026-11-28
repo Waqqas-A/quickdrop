@@ -23,6 +23,7 @@ def main() -> int:
     app = QApplication(sys.argv)
     app.setApplicationName("QuickDrop")
     app.setApplicationVersion(__version__)
+    app.setDesktopFileName("quickdrop")
     app.setOrganizationName("QuickDrop")
     app.setWindowIcon(app_icon())
 

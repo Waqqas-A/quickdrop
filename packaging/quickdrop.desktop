@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=QuickDrop
+GenericName=File Shelf
+Comment=A floating shelf for files
+Exec=quickdrop %F
+Icon=quickdrop
+Terminal=false
+Categories=Utility;
+Keywords=files;shelf;drag;drop;clipboard;
+StartupNotify=false
