@@ -4,7 +4,7 @@ A small floating shelf for files on KDE Plasma. Drop files in, keep them there w
 
 The shelf only holds **references** to your files. QuickDrop never copies, moves, or changes them.
 
-![The QuickDrop shelf](docs/screenshots/shelf.png)
+![The QuickDrop shelf](docs/screenshots/quickdrop.png)
 
 ## Features
 
