@@ -27,7 +27,7 @@ The shelf only holds **references** to your files. QuickDrop never copies, moves
 You need Python 3.10 or newer and [pipx](https://pipx.pypa.io).
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/quickdrop.git
+git clone https://github.com/Waqqas-A/quickdrop.git
 cd quickdrop
 pipx install .
 bash packaging/install-local.sh
@@ -47,7 +47,7 @@ To remove QuickDrop, run `bash packaging/uninstall-local.sh` and `pipx uninstall
 ### AppImage
 
 Releases will include a single-file AppImage. Download it from the
-[Releases page](https://github.com/YOUR-USERNAME/quickdrop/releases), make it executable and run it:
+[Releases page](https://github.com/Waqqas-A/quickdrop/releases), make it executable and run it:
 
 ```bash
 chmod +x QuickDrop-*.AppImage
