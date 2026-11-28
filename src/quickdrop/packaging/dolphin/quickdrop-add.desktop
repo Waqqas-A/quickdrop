@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Service
+MimeType=all/all;inode/directory;
+Actions=AddToQuickDrop
+X-KDE-StartupNotify=false
+
+[Desktop Action AddToQuickDrop]
+Name=Add to QuickDrop
+Icon=folder-download
+Exec=quickdrop %F

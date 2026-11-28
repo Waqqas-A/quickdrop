@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python bytecode and caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.pyright/
+
+# Build output
+build/
+dist/
+*.egg-info/
+*.AppDir/
+*.AppImage
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
