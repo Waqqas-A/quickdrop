@@ -1,4 +1,4 @@
-from PySide6.QtCore import QRectF, QSize, Qt, Signal
+from PySide6.QtCore import QSize, Qt, Signal
 from PySide6.QtGui import (
     QDragEnterEvent,
     QDragMoveEvent,
@@ -6,7 +6,6 @@ from PySide6.QtGui import (
     QPainter,
     QPaintEvent,
     QPalette,
-    QTextOption,
 )
 from PySide6.QtWidgets import QAbstractItemView, QListView
 
@@ -80,6 +79,7 @@ class ShelfView(QListView):
         if self._empty_text and model is not None and model.rowCount() == 0:
             painter = QPainter(self.viewport())
             painter.setPen(self.palette().color(QPalette.ColorRole.PlaceholderText))
-            area = QRectF(self.viewport().rect().adjusted(20, 20, -20, -20))
-            painter.drawText(area, self._empty_text, QTextOption(Qt.AlignmentFlag.AlignCenter))
+            area = self.viewport().rect().adjusted(20, 20, -20, -20)
+            flags = Qt.AlignmentFlag.AlignCenter | Qt.TextFlag.TextWordWrap
+            painter.drawText(area, int(flags), self._empty_text)
             painter.end()

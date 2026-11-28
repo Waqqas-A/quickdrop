@@ -37,8 +37,6 @@ dev = [
     "pyright>=1.1.370",    
 ]
 
-build = ["pyinstaller>=6"]
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 qt_api = "pyside6"

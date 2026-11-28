@@ -22,18 +22,17 @@ The shelf only holds **references** to your files. QuickDrop never copies, moves
 
 ## Install
 
-### From source (recommended for now)
+## Install
 
-You need Python 3.10 or newer and [pipx](https://pipx.pypa.io).
+You need Python 3.10 or newer and [pipx](https://pipx.pypa.io) (on Debian and Ubuntu: `sudo apt install pipx`).
 
 ```bash
 git clone https://github.com/Waqqas-A/quickdrop.git
 cd quickdrop
-pipx install .
-bash packaging/install-local.sh
+./install.sh
 ```
 
-The second command adds the application menu entry, the icon and the Dolphin menu entry.
+This installs QuickDrop and its requirements, and adds it to your application menu together with an "Add to QuickDrop" entry in Dolphin.
 
 On X11 sessions you may also need the Qt cursor library. On Debian and Ubuntu:
 
@@ -41,18 +40,7 @@ On X11 sessions you may also need the Qt cursor library. On Debian and Ubuntu:
 sudo apt install libxcb-cursor0
 ```
 
-To update, run `git pull` and then `pipx install --force .` again.
-To remove QuickDrop, run `bash packaging/uninstall-local.sh` and `pipx uninstall quickdrop`.
-
-### AppImage
-
-Releases will include a single-file AppImage. Download it from the
-[Releases page](https://github.com/Waqqas-A/quickdrop/releases), make it executable and run it:
-
-```bash
-chmod +x QuickDrop-*.AppImage
-./QuickDrop-*.AppImage
-```
+To update, run `git pull` and then `./install.sh` again. To remove QuickDrop, run `./uninstall.sh`.
 
 ## Keyboard shortcuts
 
