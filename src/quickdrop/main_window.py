@@ -612,5 +612,7 @@ class MainWindow(QMainWindow):
             "<p>A floating shelf for files: drop them in, then drag them out, "
             "open them, or copy their paths.</p>"
             "<p>The shelf only holds references. QuickDrop never copies, "
-            "moves, or changes your files.</p>",
+            "moves, or changes your files.</p>"
+            "<p>Free software, licensed under the GNU General Public License, "
+            "version 3 or later.</p>",
         )
