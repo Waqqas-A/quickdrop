@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "quickdrop"
 version = "0.1.0"
 description = "A floating file shelf for KDE"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["PySide6>=6.6"]
 license = "GPL-3.0-or-later"

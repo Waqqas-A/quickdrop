@@ -8,4 +8,4 @@ Icon=quickdrop
 Terminal=false
 Categories=Utility;
 Keywords=files;shelf;drag;drop;clipboard;
-StartupNotify=false
+StartupNotify=false 
